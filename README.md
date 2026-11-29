@@ -1,24 +1,37 @@
-# Pixel Perfect Replay
+# VoiceCare - Voice-First Rural Health Assistant
 
-Implement exactly the screenshot and nothing else
+## Overview
 
-This project was built with [Lovable](https://lovable.dev).
+VoiceCare is a voice-first healthcare assistant designed for elderly people and patients with chronic diseases in rural and semi-urban India.
 
-## Build with Lovable
+The application enables users to manage medicine reminders, report symptoms, book doctor appointments, and receive health assistance using simple voice commands instead of complex mobile apps.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/462683dc-23f2-4791-9d38-291197a70f72).
+Built for the Wispr x Scaler Hackathon.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+---
 
-## Development
+## Problem
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Many elderly individuals and chronic disease patients struggle with:
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+- Remembering medication schedules
+- Booking doctor appointments
+- Explaining symptoms through digital applications
+- Using smartphones due to language or literacy barriers
+
+Traditional healthcare apps rely heavily on typing and navigation, which can be difficult for these users.
+
+---
+
+## Solution
+
+VoiceCare uses voice as the primary interaction method.
+
+Users can simply speak commands such as:
+
+- "Remind me to take my diabetes medicine at 8 PM"
+- "I have had a fever for three days"
+- "Book a doctor appointment tomorrow"
+- "Inform my daughter about my appointment"
+
+The application processes voice input and guides 
